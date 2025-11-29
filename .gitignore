@@ -1,0 +1,8 @@
+/build/
+/out/
+/.gradle/
+/.vscode/
+/.idea/
+*.iml
+*.db
+*.sqlite
